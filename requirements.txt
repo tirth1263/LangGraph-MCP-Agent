@@ -1,0 +1,18 @@
+# Core agent stack
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langgraph>=0.2.0
+
+# Model Context Protocol (MCP) integration
+langchain-mcp-adapters>=0.1.0
+mcp>=1.0.0
+
+# Couchbase MCP server (exposes Couchbase as MCP tools)
+mcp-server-couchbase>=0.3.0
+
+# Web app + utilities
+streamlit>=1.36.0
+python-dotenv>=1.0.0
+
+# Notebook (optional, for the tutorial)
+jupyter>=1.0.0
